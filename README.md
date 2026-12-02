@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/PeeyushYadav11/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/PeeyushYadav11/LeetCode/tree/master/0877-stone-game) |
 | [1004-max-consecutive-ones-iii](https://github.com/PeeyushYadav11/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+| [1202-smallest-string-with-swaps](https://github.com/PeeyushYadav11/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/PeeyushYadav11/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1406-stone-game-iii](https://github.com/PeeyushYadav11/LeetCode/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PeeyushYadav11/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/PeeyushYadav11/LeetCode/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/PeeyushYadav11/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/PeeyushYadav11/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/PeeyushYadav11/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3731-find-missing-elements](https://github.com/PeeyushYadav11/LeetCode/tree/master/3731-find-missing-elements) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/PeeyushYadav11/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [1202-smallest-string-with-swaps](https://github.com/PeeyushYadav11/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PeeyushYadav11/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PeeyushYadav11/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/PeeyushYadav11/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -86,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/PeeyushYadav11/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0067-add-binary](https://github.com/PeeyushYadav11/LeetCode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/PeeyushYadav11/LeetCode/tree/master/0125-valid-palindrome) |
+| [1202-smallest-string-with-swaps](https://github.com/PeeyushYadav11/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PeeyushYadav11/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/PeeyushYadav11/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/PeeyushYadav11/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -158,10 +162,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/PeeyushYadav11/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [3310-remove-methods-from-project](https://github.com/PeeyushYadav11/LeetCode/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/PeeyushYadav11/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [3310-remove-methods-from-project](https://github.com/PeeyushYadav11/LeetCode/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
@@ -233,4 +239,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/PeeyushYadav11/LeetCode/tree/master/1201-ugly-number-iii) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/PeeyushYadav11/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
