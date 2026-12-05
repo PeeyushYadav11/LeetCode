@@ -4,12 +4,13 @@ class Solution {
 
         for(int i=0; i<s.length(); i++){
             if(!stack.isEmpty()){
-            if(Math.abs(stack.peek()-s.charAt(i))==1 || Math.abs(stack.peek()-s.charAt(i))==25 ){
-                stack.pop();
+                if(Math.abs(stack.peek()-s.charAt(i))==1 || Math.abs    (stack.peek()-s.charAt(i))==25 ){
+                    stack.pop();
+                }
+                else{
+                    stack.push(s.charAt(i));
+                }
             }
-            else{
-                stack.push(s.charAt(i));
-            }}
             else{
                 stack.push(s.charAt(i));
             }
