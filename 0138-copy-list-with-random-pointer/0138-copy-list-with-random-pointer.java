@@ -15,25 +15,34 @@ class Node {
 
 
 
+
 class Solution {
     public Node copyRandomList(Node head) {
+
         if (head == null) return null;
 
         HashMap<Node, Node> map = new HashMap<>();
 
         Node curr = head;
 
+        // Step 1: Create new nodes
         while (curr != null) {
-            map.put(curr, new Node(curr.val));
+            Node newNode = new Node(curr.val);
+
+            map.put(curr, newNode);
+
             curr = curr.next;
         }
 
+        // Step 2: Connect next and random
         curr = head;
 
         while (curr != null) {
+
             Node copy = map.get(curr);
 
             copy.next = map.get(curr.next);
+
             copy.random = map.get(curr.random);
 
             curr = curr.next;
@@ -42,3 +51,4 @@ class Solution {
         return map.get(head);
     }
 }
+
