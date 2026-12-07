@@ -28,4 +28,4 @@ class Solution {
     }
 }
 
-//we solve this also using hash map with O(n) time complexity
+//we solve this also using hash map with O(n) time complexity but switch case is more faster than hashmap
