@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PeeyushYadav11/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/PeeyushYadav11/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/PeeyushYadav11/LeetCode/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/PeeyushYadav11/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PeeyushYadav11/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/PeeyushYadav11/LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3731-find-missing-elements](https://github.com/PeeyushYadav11/LeetCode/tree/master/3731-find-missing-elements) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/PeeyushYadav11/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/PeeyushYadav11/LeetCode/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/PeeyushYadav11/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/PeeyushYadav11/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/PeeyushYadav11/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3731-find-missing-elements](https://github.com/PeeyushYadav11/LeetCode/tree/master/3731-find-missing-elements) |
 ## Binary Search
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/PeeyushYadav11/LeetCode/tree/master/0125-valid-palindrome) |
 | [1202-smallest-string-with-swaps](https://github.com/PeeyushYadav11/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PeeyushYadav11/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2301-match-substring-after-replacement](https://github.com/PeeyushYadav11/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/PeeyushYadav11/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/PeeyushYadav11/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/PeeyushYadav11/LeetCode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -284,4 +287,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/PeeyushYadav11/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/PeeyushYadav11/LeetCode/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
