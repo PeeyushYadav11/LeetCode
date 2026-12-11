@@ -10,7 +10,7 @@ class Solution {
 
         int j = 0;
 
-        // Calculate prefix
+        // Calculate prefix List
         for (int i = 0; i < n; i++) {
 
             while (j < m && s.charAt(i) != t.charAt(j)) {
@@ -25,7 +25,7 @@ class Solution {
             }
         }
 
-        // Calculate suffix
+        // Calculate suffixList
         j = m - 1;
         suffix[n] = m;
 
@@ -43,7 +43,7 @@ class Solution {
             }
         }
 
-        // Check replacement position
+        // Checking replacement position
         for (int i = 0; i < n; i++) {
 
             if (prefix[i] < suffix[i + 1]) {
