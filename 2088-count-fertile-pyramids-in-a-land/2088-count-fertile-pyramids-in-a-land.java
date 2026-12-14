@@ -1,6 +1,6 @@
 class Solution {
     public int countPyramids(int[][] grid) {
-        int result = solve(grid);
+        int result = countInversePyramid(grid);
 
         // Restore original grid
         for (int i = 0; i < grid.length; i++) {
@@ -11,7 +11,7 @@ class Solution {
 
         reverse(grid);
 
-        result += solve(grid);
+        result += countInversePyramid(grid);
 
         return result;
     }
@@ -30,7 +30,7 @@ class Solution {
         }
     }
 
-    int solve(int[][] grid) {
+    int countInversePyramid(int[][] grid) {
         int rows = grid.length;
         int cols = grid[0].length;
 
