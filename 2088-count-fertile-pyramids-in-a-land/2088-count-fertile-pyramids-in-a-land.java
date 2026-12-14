@@ -39,11 +39,8 @@ class Solution {
         for (int i = 1; i < rows; i++) {
             for (int j = 1; j < cols - 1; j++) {
 
-                if (grid[i][j] > 0) {
-                    grid[i][j] = Math.min(
-                        grid[i-1][j-1],
-                        Math.min(grid[i-1][j], grid[i-1][j+1])
-                    ) + 1;
+                if (grid[i][j] > 0 && grid[i-1][j]>0) {
+                    grid[i][j] = Math.min(grid[i-1][j-1],grid[i-1][j+1]) + 1;
 
                     result += grid[i][j] - 1;
                 }
