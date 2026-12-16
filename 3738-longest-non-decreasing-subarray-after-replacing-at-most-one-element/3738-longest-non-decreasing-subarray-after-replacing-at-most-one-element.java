@@ -12,7 +12,6 @@ class Solution {
             }
             int currLen = j-i+1;
             //case1: Increase by 1
-            
             count = Math.max(count,Math.min(currLen+1,n));
 
             //case2: explore merging
