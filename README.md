@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/PeeyushYadav11/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/PeeyushYadav11/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PeeyushYadav11/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PeeyushYadav11/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/PeeyushYadav11/LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3731-find-missing-elements](https://github.com/PeeyushYadav11/LeetCode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PeeyushYadav11/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/PeeyushYadav11/LeetCode/tree/master/1510-stone-game-iv) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PeeyushYadav11/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/PeeyushYadav11/LeetCode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PeeyushYadav11/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PeeyushYadav11/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/PeeyushYadav11/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Recursion
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/PeeyushYadav11/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [2256-minimum-average-difference](https://github.com/PeeyushYadav11/LeetCode/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PeeyushYadav11/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Design
 |  |
 | ------- |
@@ -315,4 +318,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/PeeyushYadav11/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PeeyushYadav11/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PeeyushYadav11/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
