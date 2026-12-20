@@ -15,7 +15,7 @@ class Solution {
                 min = Math.min(min, nums[j]);
                 max = Math.max(max, nums[j]);
 
-                sum += (long) max - min;
+                sum = sum + (long) max - min;
             }
         }
 
