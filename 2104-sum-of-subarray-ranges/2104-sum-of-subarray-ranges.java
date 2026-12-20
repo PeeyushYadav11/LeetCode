@@ -1,58 +1,24 @@
 
 class Solution {
     public long subArrayRanges(int[] nums) {
+
         int n = nums.length;
+        long sum = 0;
 
-        long maxSum = 0;
-        long minSum = 0;
+        for (int i = 0; i < n; i++) {
 
-        int[] stack = new int[n];
-        int top;
+            int min = nums[i];
+            int max = nums[i];
 
-        // Calculate sum of subarray maximums
-        top = -1;
+            for (int j = i; j < n; j++) {
 
-        for (int i = 0; i <= n; i++) {
-            while (top >= 0 &&
-                   (i == n || nums[stack[top]] < nums[i])) {
+                min = Math.min(min, nums[j]);
+                max = Math.max(max, nums[j]);
 
-                int mid = stack[top--];
-
-                int left = top >= 0 ? stack[top] : -1;
-                int right = i;
-
-                maxSum += (long) nums[mid]
-                        * (mid - left)
-                        * (right - mid);
-            }
-
-            if (i < n) {
-                stack[++top] = i;
+                sum += (long) max - min;
             }
         }
 
-        // Calculate sum of subarray minimums
-        top = -1;
-
-        for (int i = 0; i <= n; i++) {
-            while (top >= 0 &&
-                   (i == n || nums[stack[top]] > nums[i])) {
-
-                int mid = stack[top--];
-
-                int left = top >= 0 ? stack[top] : -1;
-                int right = i;
-
-                minSum += (long) nums[mid]
-                        * (mid - left)
-                        * (right - mid);
-            }
-
-            if (i < n) {
-                stack[++top] = i;
-            }
-        }
-
-        return maxSum - minSum;
+        return sum;
     }
 }
