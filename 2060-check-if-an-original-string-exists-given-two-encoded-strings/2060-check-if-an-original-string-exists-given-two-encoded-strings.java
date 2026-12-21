@@ -18,7 +18,7 @@ class Solution {
 
         boolean ans = false;
 
-        // Read digits from s1
+        // Reading digits from s1
         if (i < s1.length() && Character.isDigit(s1.charAt(i))) {
 
             int num = 0;
@@ -50,7 +50,7 @@ class Solution {
             }
         }
 
-        // Match letters when diff == 0
+        // Matching letters when diff == 0
         if (diff == 1000 && i < s1.length() &&
             j < s2.length() &&
             Character.isLetter(s1.charAt(i)) &&
@@ -60,14 +60,14 @@ class Solution {
             ans = solve(s1, s2, i + 1, j + 1, diff);
         }
 
-        // s1 has extra unmatched characters
+        // if s1 has extra unmatched characters
         else if (diff > 1000 && j < s2.length() &&
                  Character.isLetter(s2.charAt(j))) {
 
             ans = solve(s1, s2, i, j + 1, diff - 1);
         }
 
-        // s2 has extra unmatched characters
+        //if s2 has extra unmatched characters
         else if (diff < 1000 && i < s1.length() &&
                  Character.isLetter(s1.charAt(i))) {
 
