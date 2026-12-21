@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/PeeyushYadav11/LeetCode/tree/master/0125-valid-palindrome) |
 | [1202-smallest-string-with-swaps](https://github.com/PeeyushYadav11/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/PeeyushYadav11/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/PeeyushYadav11/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PeeyushYadav11/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/PeeyushYadav11/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/PeeyushYadav11/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/PeeyushYadav11/LeetCode/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/PeeyushYadav11/LeetCode/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/PeeyushYadav11/LeetCode/tree/master/1510-stone-game-iv) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/PeeyushYadav11/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PeeyushYadav11/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/PeeyushYadav11/LeetCode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PeeyushYadav11/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
