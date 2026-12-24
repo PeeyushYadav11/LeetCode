@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/PeeyushYadav11/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/PeeyushYadav11/LeetCode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/PeeyushYadav11/LeetCode/tree/master/0067-add-binary) |
+| [0319-bulb-switcher](https://github.com/PeeyushYadav11/LeetCode/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/PeeyushYadav11/LeetCode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/PeeyushYadav11/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/PeeyushYadav11/LeetCode/tree/master/0877-stone-game) |
@@ -338,4 +339,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/PeeyushYadav11/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/PeeyushYadav11/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
