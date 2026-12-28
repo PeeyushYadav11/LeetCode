@@ -19,16 +19,13 @@ class Solution {
 
         for (int i = 0; i < n; i++) {
 
-            coverage += diff[i];
+            coverage = coverage+ diff[i];
 
             if (coverage == 0) {
-
                 ans++;
-
-                int pos = Math.min(i + 1, n - 1);
-
-                int left = Math.max(0, pos - 1);
-                int right = Math.min(n - 1, pos + 1);
+                int position = Math.min(i + 1, n - 1);
+                int left = Math.max(0, position - 1);
+                int right = Math.min(n - 1, position + 1);
 
                 diff[left]++;
                 diff[right + 1]--;
@@ -36,7 +33,6 @@ class Solution {
                 coverage++;
             }
         }
-
         return ans;
     }
 }
