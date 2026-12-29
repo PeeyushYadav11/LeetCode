@@ -11,7 +11,7 @@ class Solution {
             int u = edge[0];
             int v = edge[1];
 
-            pre[v] |= (1 << u);
+            pre[v] = pre[v] | (1 << u);
         }
 
         int total = 1 << n;
