@@ -9,16 +9,14 @@ public class Solution extends VersionControl {
     }
 
     public int binary(int n,int l ,int h){
-        if(l>h){
-            return -1;
+        if(l==h){
+            return l;
         }
         
         int mid=l+(h-l)/2;
-        if(isBadVersion(mid) && !isBadVersion(mid-1) ){
-            return mid;
-        }
+        
         if(isBadVersion(mid)){
-            return binary(mid,l,mid-1);
+            return binary(mid,l,mid);
         }
         return binary(mid,mid+1,h);
     }
